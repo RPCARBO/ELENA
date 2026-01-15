@@ -1,0 +1,28 @@
+form {
+  max-width: 500rem;
+}
+
+label {
+  font-size: 4.8rem;
+}
+
+input {
+  margin-top: 4rem;
+  width: 40rem;
+  height: 6rem;
+  padding: 0 1rem;
+  border: .3rem solid #C4D9FF;
+  border-radius: .5rem;
+  font-size: 3.2rem;
+}
+
+button {
+  width: 15rem;
+  height: 6rem;
+  background-color: #5D97FF;
+  border: none;
+  border-radius: .5rem;
+  font-size: 2.4rem;
+  color: #FEFEFE;
+}
+
